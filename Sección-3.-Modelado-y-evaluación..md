@@ -1,0 +1,1 @@
+[Modelado](https://github.com/NicoleValeria1/BI_Proyecto_1/blob/main/Entrega1/Entrega1.ipynb)
