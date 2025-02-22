@@ -1,0 +1,1 @@
+[Modelo Canvas](https://github.com/NicoleValeria1/BI_Proyecto_1/blob/main/Documentos%20Wiki/CanvasML%20v1.2.1.pdf)
