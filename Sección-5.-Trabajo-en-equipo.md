@@ -1,4 +1,4 @@
-Nicole:\n
-* 
+Nicole:
+* Rol: 
 Sebastian\n
 Daniela\n
